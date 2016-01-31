@@ -1,2 +1,2 @@
 Welcome to the gltestcodes wiki!
-![Snapshot](snapshot.png)
+![Snapshot](blob/master/snapshot.png)
